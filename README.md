@@ -1,6 +1,6 @@
 
 <h1 align="center">Hey there, I’m Egor Iakimov! 👋</h1>
-<p align="center"><strong>Java Software Engineer | Backend Wizard | Microservices Enthusiast</strong></p>
+<p align="center"><strong>Software Engineer | Full-Stack Development | Distributed Systems</strong></p>
 
 <p align="center">
   <a href="https://github.com/EgorIakimov"><img src="https://img.shields.io/badge/GitHub-Check%20it%20Out-black?style=social&logo=github" alt="GitHub"/></a>
@@ -13,8 +13,11 @@
 
 ### 🚀 Who Am I?
 
-Hey! I’m Egor, a Java Software Engineer who loves crafting scalable systems and solving tricky problems. I’ve got a knack for backend development, microservices, and making things run faster than Usain Bolt. When I’m not coding, you might find me sipping coffee or debugging life’s mysteries.
+I'm a Software Engineer based in Seattle, currently building real-time insurance pricing systems.
 
+I have 5 years of experience developing full-stack applications across insurance, fintech, and enterprise software, with a focus on Java, distributed systems, and database performance.
+
+Outside of work, I enjoy building self-hosted applications, exploring AI-assisted development, and creating tools that solve everyday problems.
 ---
 
 ### 📢 Visitor count
