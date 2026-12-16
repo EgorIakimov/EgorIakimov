@@ -18,6 +18,7 @@ I'm a Software Engineer based in Seattle, currently building real-time insurance
 I have 5 years of experience developing full-stack applications across insurance, fintech, and enterprise software, with a focus on Java, distributed systems, and database performance.
 
 Outside of work, I enjoy building self-hosted applications, exploring AI-assisted development, and creating tools that solve everyday problems.
+
 ---
 
 ### 📢 Visitor count
