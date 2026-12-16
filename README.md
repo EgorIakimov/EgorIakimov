@@ -21,13 +21,6 @@ Outside of work, I enjoy building self-hosted applications, exploring AI-assiste
 
 ---
 
-### 📢 Visitor count
-
-<div align="center"> 
-  <img src="https://komarev.com/ghpvc/?username=EgorIakimov&color=green" alt="Visitor's Count" />
-</div>
-
----
 
 ### 🛠️ Tech Stack
 
@@ -65,12 +58,6 @@ Outside of work, I enjoy building self-hosted applications, exploring AI-assiste
 - **[Portfolio template](https://github.com/EgorIakimov/portfolio)**  
   Just cool portfolio landing page, fork it!
 
-
----
-
-### 🎉 Random Fun Fact
-
-I once optimized a workflow so hard, it finished before I hit “Run.” True story (sort of)!
 
 ---
 
