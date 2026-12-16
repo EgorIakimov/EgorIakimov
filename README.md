@@ -3,7 +3,6 @@
 <p align="center"><strong>Software Engineer | Full-Stack Development | Distributed Systems</strong></p>
 
 <p align="center">
-  <a href="https://github.com/EgorIakimov"><img src="https://img.shields.io/badge/GitHub-Check%20it%20Out-black?style=social&logo=github" alt="GitHub"/></a>
   <a href="https://linkedin.com/in/egor-iakimov"><img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=social&logo=linkedin" alt="LinkedIn"/></a>
   <a href="mailto:iamegoriakimov@gmail.com"><img src="https://img.shields.io/badge/Email-Drop%20a%20Line-red?style=social&logo=gmail" alt="Email"/></a>
   <a href="resume.pdf"><img src="https://img.shields.io/badge/Resume-Grab%20It-green?style=social&logo=pdf" alt="Resume"/></a>
@@ -36,14 +35,6 @@ Outside of work, I enjoy building self-hosted applications, exploring AI-assiste
 
 ---
 
-### 📈 My GitHub Vibes
-
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=EgorIakimov&theme=dracula" alt="GitHub Streak"/>
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=EgorIakimov&layout=compact&theme=dracula" alt="Top Languages"/>
-
-
----
-
 ### 🌟 Cool Stuff I’ve Built
 
 - **[Booktifier](https://github.com/EgorIakimov/booktifier)**  
@@ -58,9 +49,11 @@ Outside of work, I enjoy building self-hosted applications, exploring AI-assiste
 - **[Portfolio template](https://github.com/EgorIakimov/portfolio)**  
   Just cool portfolio landing page, fork it!
 
-
 ---
 
-<p align="center">
-  <img src="https://media.giphy.com/media/LmNwrBhejkK9EFP504/giphy.gif" alt="Footer Animation" width="300"/>
-</p>
+### 📈 My GitHub Vibes
+
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=EgorIakimov&theme=dracula" alt="GitHub Streak"/>
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=EgorIakimov&layout=compact&theme=dracula" alt="Top Languages"/>
+
+
