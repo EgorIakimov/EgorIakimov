@@ -35,19 +35,21 @@ Outside of work, I enjoy building self-hosted applications, exploring AI-assiste
 
 ---
 
-### 🌟 Cool Stuff I’ve Built
+### 🚀 Featured Projects
 
 - **[Booktifier](https://github.com/EgorIakimov/booktifier)**  
-  A web app for editing EPUB metadata, customizing book covers, and sending books directly to Kindle.
+  A self-hosted web app for editing EPUB metadata, customizing book covers, and sending books directly to Kindle.  
+  `Python` `JavaScript` `Docker` `Caddy`
 
 - **[License Generator](https://github.com/EgorIakimov/license-generator-v2)**  
-   Java/Angular app for generating corporate licenses.
-   
-- **[Instagram sales bot](https://github.com/EgorIakimov/instagram-sales-bot)**  
-  A bot for sending messages to Instagram users and exporting traffic to Telegram.
+  A full-stack enterprise application for generating corporate software licenses.  
+  `Java` `Angular` `Maven` `Taiga UI`
 
-- **[Portfolio template](https://github.com/EgorIakimov/portfolio)**  
-  Just cool portfolio landing page, fork it!
+- **[Portfolio Template](https://github.com/EgorIakimov/portfolio)**  
+  A customizable personal portfolio template for developers.
+
+- **[Instagram Sales Bot](https://github.com/EgorIakimov/instagram-sales-bot)**  
+  An automation tool for Instagram outreach and Telegram integration.
 
 ---
 
