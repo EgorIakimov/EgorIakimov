@@ -49,9 +49,12 @@ Hey! I’m Egor, a Java Software Engineer who loves crafting scalable systems an
 
 ### 🌟 Cool Stuff I’ve Built
 
-- **[Corporate License Generator](https://github.com/EgorIakimov/license-generator-v2)**  
-   Java/Angular app for generating corporate licenses.
+- **[Booktifier](https://github.com/EgorIakimov/booktifier)**  
+  A web app for editing EPUB metadata, customizing book covers, and sending books directly to Kindle.
 
+- **[License Generator](https://github.com/EgorIakimov/license-generator-v2)**  
+   Java/Angular app for generating corporate licenses.
+   
 - **[Instagram sales bot](https://github.com/EgorIakimov/instagram-sales-bot)**  
   A bot for sending messages to Instagram users and exporting traffic to Telegram.
 
